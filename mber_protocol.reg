@@ -1,0 +1,19 @@
+Windows Registry Editor Version 5.00
+
+; Replace YOUR_SCRIPT_PATH with the full path to open_mber.vbs
+; Use double backslashes for all path separators
+; Examples:
+;   Local:    C:\\MBER\\open_mber.vbs
+;   OneDrive: C:\\Users\\YOUR_USERNAME\\OneDrive\\MBER\\open_mber.vbs
+;   Network:  \\\\YOUR_SERVER_NAME\\MBER\\open_mber.vbs
+
+[HKEY_CLASSES_ROOT\mber]
+@="URL:MBER Protocol"
+"URL Protocol"=""
+
+[HKEY_CLASSES_ROOT\mber\shell]
+
+[HKEY_CLASSES_ROOT\mber\shell\open]
+
+[HKEY_CLASSES_ROOT\mber\shell\open\command]
+@="wscript.exe \"YOUR_SCRIPT_PATH\\open_mber.vbs\" \"%1\""

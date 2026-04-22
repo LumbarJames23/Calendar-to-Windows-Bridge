@@ -1,0 +1,15 @@
+# MBER Opener Configuration
+# Edit these values to match your environment
+# Lines starting with # are comments and are ignored
+
+# The root path that all opened files must start with (whitelist)
+# Examples:
+#   Local OneDrive:   C:\Users\YOUR_USERNAME\OneDrive
+#   Network server:   \\YOUR_SERVER_NAME
+SERVER=\\YOUR_SERVER_NAME
+
+# Path where the access log will be saved
+# Examples:
+#   Local:    C:\MBER\mber_open_log.txt
+#   OneDrive: C:\Users\YOUR_USERNAME\OneDrive\MBER\mber_open_log.txt
+LOG_PATH=C:\MBER\mber_open_log.txt
